@@ -2,6 +2,10 @@
 
 Mid-century modernism for the working desk. A theme for [kitty](https://sw.kovidgoyal.net/kitty/), in light and dark.
 
+[![kitty in Knurl Poster, light and dark](https://knurl-theme.github.io/kitty/readme.webp)](https://knurl-theme.github.io/#kitty)
+
+[See all four themes](https://knurl-theme.github.io/#kitty)
+
 ## Install
 
 Download the themes into kitty's theme folder:
